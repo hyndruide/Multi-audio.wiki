@@ -49,8 +49,11 @@ loop : if loop is 0 the sound will loop.
 
 exemple : 
 > [255,0,"P",1]  //Play the sound
+
 > [255,0,"S",1]  //Stop the sound
+
 > [0,0,"P",1,[1,1.4,1.2]]  //Play the sound in a position define by [posx,posy,posz]
+
 > [255,0,"S",1] //Stop the sound again
 
 
